@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak Luna</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header dan Navigasi -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Luna's Portfolio</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="contact.html" class="active">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="contact">
+    <h2>Form Request Project</h2>
+    <p class="desc">  
+      Isi form di bawah ini untuk berkolaborasi bersama saya! 💌
+    </p>
+
+    <form class="contact-form">
+      <label for="nama">Nama Lengkap</label>
+      <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+
+      <label for="layanan">Jenis Layanan</label>
+      <select id="layanan" name="layanan" required>
+        <option value="">-- Pilih Layanan --</option>
+        <option value="web">Pembuatan Website</option>
+        <option value="uiux">Desain UI/UX</option>
+        <option value="grafis">Desain Grafis</option>
+        <option value="konsultasi">Konsultasi Teknologi</option>
+      </select>
+
+      <label for="pesan">Deskripsi Proyek</label>
+      <textarea id="pesan" name="pesan" rows="5" placeholder="Masukan Ide kreatif mu!"></textarea>
+
+      <div class="radio-group">
+        <p>Mau Berkolaborasi Secara:</p>
+        <label><input type="radio" name="tipe" value="individu" required> Individu</label>
+        <label><input type="radio" name="tipe" value="tim"> Tim</label>
+      </div>
+
+      <div class="checkbox-group">
+        <label><input type="checkbox" required> Saya setuju dengan syarat & ketentuan</label>
+      </div>
+
+      <button type="submit" class="btn-submit"> 🪄 Submit 🪄</button>
+    </form>
+  </section>
+  <footer>
+    <p>© 2025 Luna | <a href="https://itpln.ac.id" target="_blank">itpln.ac.id</a></p>
+  </footer>
+</body>
+</html>
